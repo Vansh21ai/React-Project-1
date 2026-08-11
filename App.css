@@ -1,0 +1,62 @@
+*{
+  margin:0;
+  padding :0;
+  box-sizing:border-box;
+}
+.navbar{
+  background-color: #4d4da8;
+  overflow: hidden;
+  display:flex;
+  justify-content:space-around;
+  padding :50px 8%;
+}
+.navbar h2{
+  color:rgb(98,98,230);
+}
+.links{
+  display:flex;
+  gap:10px;
+}
+.links a{
+  color:white;
+  text-decoration:none;
+  padding:14px 16px;
+  display:block;
+}
+.btn{
+  background-color:rgb(98,98,230);
+  color:white;
+  border:none;
+  padding:10px 20px;
+  cursor:pointer;
+}
+
+.hero-section{
+  display:flex;
+  padding: 70px 8%;
+  background-color: #4d4da8;
+  overflow: hidden;
+  justify-content:space-around;
+
+}
+
+.hero-section h2{
+  margin-bottom: 10px;
+}
+.hero-section p{
+  margin-bottom: 2opx;
+  padding: 20px;
+}
+.product-section{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 70px 8%;
+  gap:20px;
+}
+.product-section h2{
+  margin-bottom: 10px;
+}
+.product-section p{
+  margin-bottom: 20px;
+  padding: 20px;
+}
